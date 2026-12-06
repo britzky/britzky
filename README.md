@@ -1,17 +1,9 @@
 <h1 align="center">Hi 👋, I'm John</h1>
-<h3 align="center">Full-Stack Engineer | Turning tea into scalable code</h3>
+<h3 align="center">Technical consultant | Lifelong learner and avid Disc golfer</h3>
 
-- 🔭 I’m currently working on MyPDP
-
-- 🌱 I’m currently learning **Java**
-
-- 👨‍💻 All of my projects are available at [John Clapper's Portfolio](https://johnclapperportfolio.netlify.app)
-
-- 💬 Ask me about **React, JavaScript, HTML, CSS, Java, Python, FastAPI, Flask**
+- 🔭 I’m currently learning **Terraform**
 
 - 📫 How to reach me **johnclapper89@gmail.com**
-
-- ⚡ Fun fact **I'm a big fan of Christmas**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
